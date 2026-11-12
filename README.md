@@ -1,139 +1,120 @@
 <p align="center">
-  <img width="1100" src="https://github.com/GianLucaSpagnolo/GianLucaSpagnolo/blob/main/res/F1%20SYNTHWAVE.jpg" alt="F1-SYNTHWAVE">
+  <img width="1100" src="res/F1%20SYNTHWAVE.jpg" alt="F1 synthwave banner">
 </p>
 
 <h1 align="center">Hi! I'm Gian Luca Spagnolo 🤠</h1>
+<h3 align="center">Full Stack &amp; AI Developer · Computer Engineer FIUBA</h3>
 
-<br>
+<p align="center">
+  I build software that mixes <b>solid backend engineering with applied AI</b>: microservices, APIs, mobile and web apps, Machine Learning and cloud deployments.
+</p>
 
-<img align = "right" src="https://github.com/GianLucaSpagnolo/GianLucaSpagnolo/blob/main/res/pokemon.gif" alt="pokemon" width="305" height="265"/>
-
-<br>
-<br>
-
-- 🗺️ Buenos Aires, Argentina 🇦🇷
-- 🏛️ I’m currently studying at FIUBA
-- 📚 Informatics & Social Engineering Student
-- 🤓 Also University Assistant at FIUBA
-- 🌱 I’m currently learning Rust & Golang
-- 🔥 Ask me anything about cloud & metrics!
-
-<br>
-<br>
-<br>
+- 🗺️ Located in CABA, Buenos Aires, Argentina
+- 🏛️ Computer Engineer at **FIUBA** (University of Buenos Aires)
+- 💼 Full Stack &amp; AI Developer at **Magiis AR** (since Sep. 2026)
+- 🌱 Currently deepening: Rust, Go, Kubernetes, cloud &amp; observability
+- 🗣️ Spanish (native) · English (B2)
 
 ---
 
-<h3>💻 Languages and Tools </h3>
+## 💻 Tech Stack
 
-<p align="center">
-  <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://github.com/GianLucaSpagnolo/GianLucaSpagnolo/blob/main/logo/linux.png" alt="linux" width="40" height="40"/> </a> 
-  <a href="https://developer.microsoft.com/en-us/" target="_blank" rel="noreferrer"> <img src="https://github.com/GianLucaSpagnolo/GianLucaSpagnolo/blob/main/logo/microsoft.png" alt="microsoft" width="40" height="40"/> </a> 
-  <a href="https://www.apple.com/es/os/macos/" target="_blank" rel="noreferrer"> <img src="https://github.com/GianLucaSpagnolo/GianLucaSpagnolo/blob/main/logo/mac-os.png" alt="mac os" width="40" height="40"/> </a> 
-  <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://github.com/GianLucaSpagnolo/GianLucaSpagnolo/blob/main/logo/git.png" alt="git" width="40" height="40"/> </a> 
-  <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://github.com/GianLucaSpagnolo/GianLucaSpagnolo/blob/main/logo/docker.png" alt="docker" width="40" height="40"/> </a> 
-  <a href="https://docs.docker.com/compose/" target="_blank" rel="noreferrer"> <img src="https://github.com/GianLucaSpagnolo/GianLucaSpagnolo/blob/main/logo/docker-compose.png" alt="docker compose" width="40" height="40"/> </a> 
-  <a href="https://learn.microsoft.com/es-es/devops/plan/what-is-scrum" target="_blank" rel="noreferrer"> <img src="https://github.com/GianLucaSpagnolo/GianLucaSpagnolo/blob/main/logo/scrum.png" alt="scrum" width="40" height="40"/> </a> 
-  <a href="https://kanbantool.com/es/metodologia-kanban" target="_blank" rel="noreferrer"> <img src="https://github.com/GianLucaSpagnolo/GianLucaSpagnolo/blob/main/logo/kanban.png" alt="kanban" width="40" height="40"/> </a> 
-  <a href="https://jira.atlassian.com/" target="_blank" rel="noreferrer"> <img src="https://github.com/GianLucaSpagnolo/GianLucaSpagnolo/blob/main/logo/jira.png" alt="jira" width="40" height="40"/> </a> 
-  <a href="https://illustrator.adobe.com/" target="_blank" rel="noreferrer"> <img src="https://github.com/GianLucaSpagnolo/GianLucaSpagnolo/blob/main/logo/adobe-illustrator.jpeg" alt="illustrator" width="40" height="40"/> </a> 
-  <a href="https://www.photoshop.com" target="_blank" rel="noreferrer"> <img src="https://github.com/GianLucaSpagnolo/GianLucaSpagnolo/blob/main/logo/photoshop.png" alt="photoshop" width="40" height="40"/> </a> 
-  <a href="https://html5.org/" target="_blank" rel="noreferrer"> <img src="https://github.com/GianLucaSpagnolo/GianLucaSpagnolo/blob/main/logo/html5.svg" alt="html5" width="40" height="40"/> </a> 
-  <a href="https://www.w3.org/Style/CSS/Overview.en.html" target="_blank" rel="noreferrer"> <img src="https://github.com/GianLucaSpagnolo/GianLucaSpagnolo/blob/main/logo/css3.svg" alt="css3" width="40" height="40"/> </a> 
-  <a href="https://angular.io" target="_blank" rel="noreferrer"> <img src="https://github.com/GianLucaSpagnolo/GianLucaSpagnolo/blob/main/logo/angular.png" alt="angular" width="40" height="40"/> </a> 
-  <a href="https://es.react.dev/" target="_blank" rel="noreferrer"> <img src="https://github.com/GianLucaSpagnolo/GianLucaSpagnolo/blob/main/logo/react.png" alt="react" width="40" height="40"/> </a>
-  <a href="https://www.javascript.com/" target="_blank" rel="noreferrer"> <img src="https://github.com/GianLucaSpagnolo/GianLucaSpagnolo/blob/main/logo/javascript.png" alt="javascript" width="40" height="40"/> </a> 
-  <a href="https://nodejs.org/es" target="_blank" rel="noreferrer"> <img src="https://github.com/GianLucaSpagnolo/GianLucaSpagnolo/blob/main/logo/nodejs.png" alt="nodejs" width="40" height="40"/> </a> 
-  <a href="https://www.iso.org/standard/74528.html" target="_blank" rel="noreferrer"> <img src="https://github.com/GianLucaSpagnolo/GianLucaSpagnolo/blob/main/logo/c.png" alt="c" width="40" height="40"/> </a> 
-  <a href="https://isocpp.org/" target="_blank" rel="noreferrer"> <img src="https://github.com/GianLucaSpagnolo/GianLucaSpagnolo/blob/main/logo/cpp.svg" alt="cplusplus" width="40" height="40"/> </a> 
-  <a href="https://learn.microsoft.com/en-us/dotnet/csharp/" target="_blank" rel="noreferrer"> <img src="https://github.com/GianLucaSpagnolo/GianLucaSpagnolo/blob/main/logo/csharp.png" alt="csharp" width="40" height="40"/> </a> 
-  <a href="https://www.rust-lang.org" target="_blank" rel="noreferrer"> <img src="https://github.com/GianLucaSpagnolo/GianLucaSpagnolo/blob/main/logo/rust-lang.png" alt="rust" width="40" height="40"/> </a> 
-  <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://github.com/GianLucaSpagnolo/GianLucaSpagnolo/blob/main/logo/java.svg" alt="java" width="40" height="40"/> </a> 
-  <a href="https://golang.org" target="_blank" rel="noreferrer"> <img src="https://github.com/GianLucaSpagnolo/GianLucaSpagnolo/blob/main/logo/golang.png" alt="go" width="40" height="40"/> </a> 
-  <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://github.com/GianLucaSpagnolo/GianLucaSpagnolo/blob/main/logo/python.svg" alt="python" width="40" height="40"/> </a> 
-  <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://github.com/GianLucaSpagnolo/GianLucaSpagnolo/blob/main/logo/mysql.svg" alt="mysql" width="40" height="40"/> </a> 
-  <a href="https://www.postgresql.org/" target="_blank" rel="noreferrer"> <img src="https://github.com/GianLucaSpagnolo/GianLucaSpagnolo/blob/main/logo/postgresql.png" alt="postgresql" width="40" height="40"/> </a> 
-  <a href="https://cassandra.apache.org/" target="_blank" rel="noreferrer"> <img src="https://github.com/GianLucaSpagnolo/GianLucaSpagnolo/blob/main/logo/cassandra.png" alt="cassandra" width="40" height="40"/> </a> 
-  <a href="https://www.mongodb.com/es" target="_blank" rel="noreferrer"> <img src="https://github.com/GianLucaSpagnolo/GianLucaSpagnolo/blob/main/logo/mongodb.png" alt="mongodb" width="40" height="40"/> </a> 
-  <a href="https://redis.io/" target="_blank" rel="noreferrer"> <img src="https://github.com/GianLucaSpagnolo/GianLucaSpagnolo/blob/main/logo/redis.png" alt="redis" width="40" height="40"/> </a> 
-  <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://github.com/GianLucaSpagnolo/GianLucaSpagnolo/blob/main/logo/pandas.png" alt="pandas" width="40" height="40"/> </a> 
-  <a href="https://seaborn.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://github.com/GianLucaSpagnolo/GianLucaSpagnolo/blob/main/logo/seaborn.png" alt="seaborn" width="40" height="40"/> </a> 
-  <a href="https://aws.amazon.com/es/" target="_blank" rel="noreferrer"> <img src="https://github.com/GianLucaSpagnolo/GianLucaSpagnolo/blob/main/logo/aws.png" alt="aws" width="40" height="40"/> </a> 
-  <a href="https://portal.azure.com/" target="_blank" rel="noreferrer"> <img src="https://github.com/GianLucaSpagnolo/GianLucaSpagnolo/blob/main/logo/azure.png" alt="azure" width="40" height="40"/> </a> 
-  <a href="https://developer.hashicorp.com/terraform" target="_blank" rel="noreferrer"> <img src="https://github.com/GianLucaSpagnolo/GianLucaSpagnolo/blob/main/logo/terraform.png" alt="terraform" width="40" height="40"/> </a> 
-  <a href="https://docs.ansible.com/" target="_blank" rel="noreferrer"> <img src="https://github.com/GianLucaSpagnolo/GianLucaSpagnolo/blob/main/logo/ansible.png" alt="ansible" width="40" height="40"/> </a> 
-  <a href="https://graphiteapp.org/" target="_blank" rel="noreferrer"> <img src="https://github.com/GianLucaSpagnolo/GianLucaSpagnolo/blob/main/logo/graphite.png" alt="graphite" width="40" height="40"/> </a> 
-  <a href="https://grafana.com/" target="_blank" rel="noreferrer"> <img src="https://github.com/GianLucaSpagnolo/GianLucaSpagnolo/blob/main/logo/grafana.png" alt="grafana" width="40" height="40"/> </a> 
-  <a href="https://www.wireshark.org/" target="_blank" rel="noreferrer"> <img src="https://github.com/GianLucaSpagnolo/GianLucaSpagnolo/blob/main/logo/wireshark.png" alt="wireshark" width="40" height="40"/> </a> 
+<p><b>Languages</b><br>
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"/>
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript"/>
+<img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java"/>
+<img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust"/>
+<img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go"/>
+<img src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black" alt="C"/>
+<img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++"/>
+<img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=csharp&logoColor=white" alt="C#"/>
+<img src="https://img.shields.io/badge/Ruby-CC342D?style=flat-square&logo=ruby&logoColor=white" alt="Ruby"/>
+<img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP"/>
+</p>
+<p><b>Backend & APIs</b><br>
+<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI"/>
+<img src="https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white" alt="NestJS"/>
+<img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js"/>
+<img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" alt="Express"/>
+<img src="https://img.shields.io/badge/Fastify-000000?style=flat-square&logo=fastify&logoColor=white" alt="Fastify"/>
+<img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot"/>
+<img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" alt="Flask"/>
+<img src="https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white" alt="Django"/>
+<img src="https://img.shields.io/badge/REST%20%2F%20OpenAPI-6BA539?style=flat-square&logo=openapiinitiative&logoColor=white" alt="REST / OpenAPI"/>
+<img src="https://img.shields.io/badge/RabbitMQ-FF6600?style=flat-square&logo=rabbitmq&logoColor=white" alt="RabbitMQ"/>
+<img src="https://img.shields.io/badge/Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white" alt="Kafka"/>
+</p>
+<p><b>Frontend & Mobile</b><br>
+<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React"/>
+<img src="https://img.shields.io/badge/React%20Native-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React Native"/>
+<img src="https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white" alt="Expo"/>
+<img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js"/>
+<img src="https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white" alt="Angular"/>
+<img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite"/>
+<img src="https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS"/>
+</p>
+<p><b>Databases</b><br>
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL"/>
+<img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB"/>
+<img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" alt="Redis"/>
+<img src="https://img.shields.io/badge/Cassandra-1287B1?style=flat-square&logo=apachecassandra&logoColor=white" alt="Cassandra"/>
+<img src="https://img.shields.io/badge/Oracle-F80000?style=flat-square&logo=oracle&logoColor=white" alt="Oracle"/>
+<img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite"/>
+</p>
+<p><b>Data & AI</b><br>
+<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch"/>
+<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn"/>
+<img src="https://img.shields.io/badge/XGBoost-1A73E8?style=flat-square" alt="XGBoost"/>
+<img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas"/>
+<img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy"/>
+<img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" alt="OpenCV"/>
+<img src="https://img.shields.io/badge/OCR%20%28Tesseract%20%C2%B7%20PaddleOCR%29-555555?style=flat-square" alt="OCR (Tesseract · PaddleOCR)"/>
+<img src="https://img.shields.io/badge/Databricks-FF3621?style=flat-square&logo=databricks&logoColor=white" alt="Databricks"/>
+<img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" alt="Power BI"/>
+</p>
+<p><b>Cloud, DevOps & Observability</b><br>
+<img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white" alt="AWS"/>
+<img src="https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white" alt="Azure"/>
+<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker"/>
+<img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white" alt="Kubernetes"/>
+<img src="https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white" alt="Terraform"/>
+<img src="https://img.shields.io/badge/Ansible-EE0000?style=flat-square&logo=ansible&logoColor=white" alt="Ansible"/>
+<img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions"/>
+<img src="https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white" alt="Jenkins"/>
+<img src="https://img.shields.io/badge/GitLab-FC6D26?style=flat-square&logo=gitlab&logoColor=white" alt="GitLab"/>
+<img src="https://img.shields.io/badge/Railway-0B0D0E?style=flat-square&logo=railway&logoColor=white" alt="Railway"/>
+<img src="https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white" alt="Grafana"/>
+<img src="https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white" alt="Prometheus"/>
+<img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux"/>
+</p>
+<p><b>Generative AI</b><br>
+<img src="https://img.shields.io/badge/Claude%20Code-D97757?style=flat-square&logo=anthropic&logoColor=white" alt="Claude Code"/>
+<img src="https://img.shields.io/badge/GitHub%20Copilot-000000?style=flat-square&logo=githubcopilot&logoColor=white" alt="GitHub Copilot"/>
+<img src="https://img.shields.io/badge/OpenAI%20API-412991?style=flat-square&logo=openai&logoColor=white" alt="OpenAI API"/>
+<img src="https://img.shields.io/badge/MCP-555555?style=flat-square" alt="MCP Servers"/>
+</p>
+<p><b>Tools & Methods</b><br>
+<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git"/>
+<img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"/>
+<img src="https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white" alt="Jira"/>
+<img src="https://img.shields.io/badge/Scrum-555555?style=flat-square" alt="Scrum"/>
+<img src="https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white" alt="Wireshark"/>
+<img src="https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white" alt="Figma"/>
+<img src="https://img.shields.io/badge/GDB%20%C2%B7%20Valgrind-555555?style=flat-square" alt="GDB · Valgrind"/>
 </p>
 
 ---
 
-<details>
-  <summary>🚀 My Projects</summary>
+## 🚀 My Projects
 
-  <br>
-    <div width="100%" align="center">
-      <a align="center" href="https://github.com/GianLucaSpagnolo/GianLucaSpagnolo.github.io" title="Mis Proyectos"><img align="center" height=140 width=400 src="https://github-readme-stats.vercel.app/api/pin/?username=GianLucaSpagnolo&repo=GianLucaSpagnolo.github.io&border_radius=14&bg_color=45,FC5252,F237EF&title_color=000000&text_color=000000"></a>
-      <a align="center" href="https://github.com/GianLucaSpagnolo/TP2-Redes-SDN" title="Redes"><img align="center" height=140 width=400 src="https://github-readme-stats.vercel.app/api/pin/?username=GianLucaSpagnolo&repo=TP2-Redes-SDN&border_radius=14&bg_color=45,FC5252,F237EF&title_color=000000&text_color=000000"></a>
-    </div>
-  <br/>
 
-  <br>
-    <div width="100%" align="center">
-      <a align="center" href="https://github.com/GianLucaSpagnolo/TP-Taller-RGREP" title="Taller de Programación (Individual)"><img align="center" height=140 width=400 src="https://github-readme-stats.vercel.app/api/pin/?username=GianLucaSpagnolo&repo=TP-Taller-RGREP&border_radius=14&bg_color=45,FC5252,F237EF&title_color=000000&text_color=000000"></a>
-      <a align="center" href="https://github.com/GianLucaSpagnolo/TP-Taller-1" title="Taller de Programación (Equipo)"><img align="center" height=140 width=400 src="https://github-readme-stats.vercel.app/api/pin/?username=GianLucaSpagnolo&repo=TP-Taller-1&border_radius=14&bg_color=45,FC5252,F237EF&title_color=000000&text_color=000000"></a>
-    </div>
-  <br/>
-
-  <br>
-    <div width="100%" align="center">
-      <a align="center" href="https://github.com/GianLucaSpagnolo/TDA_cursada" title="Teoría de Algoritmos"><img align="center" height=140 width=400 src="https://github-readme-stats.vercel.app/api/pin/?username=GianLucaSpagnolo&repo=TDA_cursada&border_radius=14&bg_color=45,FC5252,F237EF&title_color=000000&text_color=000000"></a>
-      <a align="center" href="https://github.com/GianLucaSpagnolo/TP-SisOps-FileSystem" title="Sistemas Operativos (3)"><img align="center" height=140 width=400 src="https://github-readme-stats.vercel.app/api/pin/?username=GianLucaSpagnolo&repo=TP-SisOps-FileSystem&border_radius=14&bg_color=45,FC5252,F237EF&title_color=000000&text_color=000000"></a>
-    </div>
-  <br/>
-
-  <br>
-    <div width="100%" align="center">
-      <a align="center" href="https://github.com/GianLucaSpagnolo/TP-SisOps-Sched" title="Sistemas Operativos (2)"><img align="center" height=140 width=400 src="https://github-readme-stats.vercel.app/api/pin/?username=GianLucaSpagnolo&repo=TP-SisOps-Sched&border_radius=14&bg_color=45,FC5252,F237EF&title_color=000000&text_color=000000"></a>
-      <a align="center" href="https://github.com/GianLucaSpagnolo/TP-SisOps-Shell" title="Sistemas Operativos (1)"><img align="center" height=140 width=400 src="https://github-readme-stats.vercel.app/api/pin/?username=GianLucaSpagnolo&repo=TP-SisOps-Shell&border_radius=14&bg_color=45,FC5252,F237EF&title_color=000000&text_color=000000"></a>
-    </div>
-  <br/>
-
-  <br>
-    <div width="100%" align="center">
-      <a align="center" href="https://github.com/GianLucaSpagnolo/Informe_Organizacion_del_Computador" title="Organización del Computador"><img align="center" height=140 width=400 src="https://github-readme-stats.vercel.app/api/pin/?username=GianLucaSpagnolo&repo=Informe_Organizacion_del_Computador&border_radius=14&bg_color=45,FC5252,F237EF&title_color=000000&text_color=000000"></a>
-      <a align="center" href="https://github.com/GianLucaSpagnolo/TP-Algo3-2023C2" title="Algoritmos y Programacion 3"><img align="center" height=140 width=400 src="https://github-readme-stats.vercel.app/api/pin/?username=GianLucaSpagnolo&repo=TP-Algo3-2023C2&border_radius=14&bg_color=45,F237EF,FC5252&title_color=000000&text_color=000000"></a>
-    </div>
-  <br/>
-
-  <!--
-  <br>
-    <div width="100%" align="center">
-      <a align="center" href="https://github.com/GianLucaSpagnolo/TP-Algo2" title="Algoritmos y Programacion 2"><img align="center" height=140 width=400 src="https://github-readme-stats.vercel.app/api/pin/?username=GianLucaSpagnolo&repo=TP-Algo2&border_radius=14&bg_color=45,FC5252,F237EF&title_color=000000&text_color=000000"></a>
-      <a align="center" href="https://github.com/GianLucaSpagnolo/TP-Algo1" title="Algoritmos y Programacion 1"><img align="center" height=140 width=400 src="https://github-readme-stats.vercel.app/api/pin/?username=GianLucaSpagnolo&repo=TP-Algo1&border_radius=14&bg_color=45,F237EF,FC5252&title_color=000000&text_color=000000"></a>
-    </div>
-  <br/>
-  -->
-  
-</details>
-
----
-
-<details>
-  <summary>📊 GitHub Stats</summary>
-  <a href="https://github.com/anuraghazra/github-readme-stats">
-    <img height=300 width=1000 align="center" src="https://github-readme-stats.vercel.app/api?username=GianLucaSpagnolo&include_all_commits=true&show_icons=true&bg_color=45,FC5252,F237EF&title_color=000000&text_color=000000&icon_color=000000&rank_icon=github&hide=contribs&show=reviews,prs_merged,prs_merged_percentage"/>
-  </a>
-  <h3></h3>
-  <a href="https://github.com/anuraghazra/convoychat">
-    <img height=270 width=1000 align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=GianLucaSpagnolo&include_all_commits=true&layout=compact&langs_count=8&card_width=320&bg_color=45,F237EF,FC5252&title_color=000000&text_color=000000"/>
-  </a>
-</details>
 
 ---
 
 <h3 align="center">🌐 Connect with me 🌐</h3>
+
 <p align="center">
   <a href="https://www.linkedin.com/in/gian-luca-spagnolo/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="Linkedin" height="30" width="40" /></a>
   <p2>               </p2>
@@ -141,6 +122,5 @@
   <p2>               </p2>
   <a href="https://discordapp.com/users/692031842257338378" target="blank"><img align="center" src="https://logodownload.org/wp-content/uploads/2017/11/discord-logo-1-1.png" alt="Discord" height="40" width="40" /></a>
 </p>
-
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=80&color=FE52AA&textBg=false&reversal=true&section=footer" width="100%"/>
