@@ -15,8 +15,6 @@
 - 🌱 Currently deepening: Rust, Go, Kubernetes, cloud &amp; observability
 - 🗣️ Spanish (native) · English (B2)
 
----
-
 ## 💻 Tech Stack
 
 <p><b>Languages</b><br>
@@ -105,11 +103,9 @@
 <img src="https://img.shields.io/badge/GDB%20%C2%B7%20Valgrind-555555?style=flat-square" alt="GDB · Valgrind"/>
 </p>
 
----
-
 ## 🚀 My Projects
 
-
+COMING SOON
 
 ---
 
