@@ -6,7 +6,7 @@
 <h3 align="center">Full Stack &amp; AI Developer · Computer Engineer FIUBA</h3>
 
 <p align="center">
-  I build software that mixes <b>solid backend engineering with applied AI</b>: microservices, APIs, mobile and web apps, Machine Learning and cloud deployments. <b>Estimated graduation date: December 2026</b> 🕜
+  I build software that mixes <b>solid backend engineering with applied AI</b>: microservices, APIs, mobile and web apps, Machine Learning and cloud deployments.
 </p>
 
 - 🗺️ Located in CABA, Buenos Aires, Argentina
