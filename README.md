@@ -3,15 +3,15 @@
 </p>
 
 <h1 align="center">Hi! I'm Gian Luca Spagnolo 🤠</h1>
-<h3 align="center">Full Stack &amp; AI Developer · Computer Engineer FIUBA</h3>
+<h3 align="center">Full Stack &amp; AI Developer · Informatics Engineer FIUBA</h3>
 
 <p align="center">
   I build software that mixes <b>solid backend engineering with applied AI</b>: microservices, APIs, mobile and web apps, Machine Learning and cloud deployments.
 </p>
 
 - 🗺️ Located in CABA, Buenos Aires, Argentina
-- 🏛️ Computer Engineer at **FIUBA** (University of Buenos Aires)
-- 💼 Full Stack &amp; AI Developer at **Magiis AR** (since Sep. 2026)
+- 🏛️ Informatics Engineer at **FIUBA** (University of Buenos Aires) since Dec. 2026
+- 💼 Full Stack &amp; AI Developer at **Magiis AR** since Sep. 2026
 - 🌱 Currently deepening: Rust, Go, Kubernetes, cloud &amp; observability
 - 🗣️ Spanish (native) · English (B2)
 
